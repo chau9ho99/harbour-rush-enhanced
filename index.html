@@ -4891,7 +4891,7 @@ const envCode=`
  ${Wg}
  `;
 
-function Zh(){ln=innerWidth,Ft=innerHeight,Ns=et(ln/1440,Ft/830);let n=et(devicePixelRatio,2);Na.width=ln*n,Na.height=Ft*n,im.setTransform(n,0,0,n,0,0);let e=et(1.25,devicePixelRatio,Math.sqrt((rm?9e5:185e4)/(ln*Ft)))*zi;Mi.setSize(Math.round(ln*e),Math.round(Ft*e),!1);let t=zi<.72?.33:.41;cd.setSize(Math.round(ln*e*t),Math.round(Ft*e*t)),rn.aspect=yr.aspect=ln/Ft,rn.updateProjectionMatrix()}Zh();function rr(n,e=n){let t=document.createElement("canvas");return t.width=n,t.height=e,t.getContext("2d",{willReadFrequently:!0})}function ss(n){let e=new vo(n.canvas);return e.anisotropy=2,e}var sm=rr(4096),Ch=512;function jt(n,e){let t=sm;t.save(),t.translate(n%8*Ch,(n>>3)*Ch),t.beginPath(),t.rect(0,0,Ch,Ch),t.clip(),e(t),t.restore()}function G(n,e,t=0,i=0,r=512,s=512){n.fillStyle=e,n.fillRect(t,i,r,s)}function xn(n,e,t,i,r,s,o=490,a=ri,l=900){if(/[一-鿿]/.test(e))a=Er;n.font=l+" "+r+"px "+a,n.fillStyle=s,n.textAlign="center",n.textBaseline="middle",n.fillText(e,t,i,o)}function _l(n,e,t=24){n.shadowColor=e,n.shadowBlur=t}function ti(n,e,t,...i){n.beginPath(),n.moveTo(...i.shift());for(let r of i)n.lineTo(...r);n.strokeStyle=e,n.lineWidth=t,n.stroke()}jt(0,n=>G(n,"white"));for(let n=1;n<=12;n++)jt(n,e=>{let t=n>=7,i=Fi(t?[12,16,24]:[5,6,7]),r=t?32:12,s=512/i,o=512/r;G(e,Fi(t?["#131432","#181933","#0c1830"]:["#373049","#342e44","#242035","#20263d","#312238"]));for(let a=0;a<512;a+=o){G(e,"#06071a66",0,a,512,o*.12);for(let l=0;l<511;l+=s){let c=Pe()<.32,u=Fi(c?["#ffe0b2","#e89671","#93defd","#73aaca","#ffba84","#a5b7fe"]:["#172034","#272d50","#323358","#16172a"]),f=t?.82:.7;G(e,"#0d1124",l+s*.08,a+o*.16,s*f+2,o*.73),e.globalAlpha=c?.45+Pe()*.55:1,G(e,u,l+s*.08,a+o*.15,s*f,o*.59),e.globalAlpha=1,t&&c&&(G(e,"#fef5e885",l+s*.12,a+o*.167,s*.745,1.45),G(e,"#0a1537aa",l+s*.414,a+o*.149,1,o*.61)),t||(c&&(G(e,"#fff6d994",l+s*.09,a+o*.17,s*.684,1.64),G(e,"#18152b70",l+s*.08,a+o*.41,s*.28,o*.331)),G(e,"#181229",l+s*.45,a+o*.15,3,o*.6),G(e,"#080c2077",l+5,a+o*.39,s*.7,o*.09),Pe()<.45&&(G(e,"#111328",l+s*.45,a+o*.64,s*.39,13),G(e,"#676078",l+s*.45,a+o*.61,s*.35,10),G(e,"#27283e",l+s*.5,a+o*.63,s*.18,7)),G(e,"#080b1c",l+s*.9,0,3,512),G(e,"#645473",l+s*.94,0,1,512))}}});var am=["\u661F\u971E\u51B0\u5BA4","\u91D1\u9BC9\u9152\u6A13","\u85CD\u6708\u96FB\u5668","\u7D2B\u96F2\u8CD3\u9928","\u7D05\u5E06\u8336\u9910\u5EF3","\u6D77\u661F\u62BC","\u5929\u8679\u9EBB\u96C0","\u9280\u6CB3\u5531\u7247","\u842C\u666F\u85E5\u623F","\u9F8D\u5F71\u6232\u9662","\u7389\u862D\u9905\u5BB6","\u9713\u6E2F\u591C\u5E02","\u5F69\u9CF3\u73E0\u5BF6","\u591C\u5149\u7167\u76F8\u9928","\u7FE0\u96F2\u8336\u838A","\u6E2F\u7063\u9EB5\u5BB6"],om=["STAR ICE","GOLDEN KOI","BLUE MOON","VIOLET INN","RED SAIL","PAWN","RAINBOW","GALAXY","PHARMACY","DRAGON","MAGNOLIA","NIGHT MARKET","JADE GEMS","PHOTO","JADE TEA","HARBOUR"],Fa=["#ff2948","#ff8525","#00deff","#fd39ac","#ff304c","#13ffbd","#ff3562","#4a8aff","#ff4436","#ffd245","#fb4d9f","#0ee7f6","#ffa327","#d544ff","#00f9b7","#ff492e"],ri='-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,"Noto Sans CJK TC",sans-serif',Er='"PierDisplay",serif',Bf='"PierBrush",serif',Nr=Er;
+function Zh(){ln=innerWidth,Ft=innerHeight,Ns=et(ln/1440,Ft/830);let n=et(devicePixelRatio,2);Na.width=ln*n,Na.height=Ft*n,im.setTransform(n,0,0,n,0,0);let e=et(2,devicePixelRatio,Math.sqrt((rm?18e5:26e5)/(ln*Ft)))*zi;Mi.setSize(Math.round(ln*e),Math.round(Ft*e),!1);let t=zi<.78?.48:.56;cd.setSize(Math.round(ln*e*t),Math.round(Ft*e*t)),rn.aspect=yr.aspect=ln/Ft,rn.updateProjectionMatrix()}Zh();function rr(n,e=n){let t=document.createElement("canvas");return t.width=n,t.height=e,t.getContext("2d",{willReadFrequently:!0})}function ss(n){let e=new vo(n.canvas);return e.anisotropy=2,e}var sm=rr(4096),Ch=512;function jt(n,e){let t=sm;t.save(),t.translate(n%8*Ch,(n>>3)*Ch),t.beginPath(),t.rect(0,0,Ch,Ch),t.clip(),e(t),t.restore()}function G(n,e,t=0,i=0,r=512,s=512){n.fillStyle=e,n.fillRect(t,i,r,s)}function xn(n,e,t,i,r,s,o=490,a=ri,l=900){if(/[一-鿿]/.test(e))a=Er;n.font=l+" "+r+"px "+a,n.fillStyle=s,n.textAlign="center",n.textBaseline="middle",n.fillText(e,t,i,o)}function _l(n,e,t=24){n.shadowColor=e,n.shadowBlur=t}function ti(n,e,t,...i){n.beginPath(),n.moveTo(...i.shift());for(let r of i)n.lineTo(...r);n.strokeStyle=e,n.lineWidth=t,n.stroke()}jt(0,n=>G(n,"white"));for(let n=1;n<=12;n++)jt(n,e=>{let t=n>=7,i=Fi(t?[12,16,24]:[5,6,7]),r=t?32:12,s=512/i,o=512/r;G(e,Fi(t?["#131432","#181933","#0c1830"]:["#373049","#342e44","#242035","#20263d","#312238"]));for(let a=0;a<512;a+=o){G(e,"#06071a66",0,a,512,o*.12);for(let l=0;l<511;l+=s){let c=Pe()<.32,u=Fi(c?["#ffe0b2","#e89671","#93defd","#73aaca","#ffba84","#a5b7fe"]:["#172034","#272d50","#323358","#16172a"]),f=t?.82:.7;G(e,"#0d1124",l+s*.08,a+o*.16,s*f+2,o*.73),e.globalAlpha=c?.45+Pe()*.55:1,G(e,u,l+s*.08,a+o*.15,s*f,o*.59),e.globalAlpha=1,t&&c&&(G(e,"#fef5e885",l+s*.12,a+o*.167,s*.745,1.45),G(e,"#0a1537aa",l+s*.414,a+o*.149,1,o*.61)),t||(c&&(G(e,"#fff6d994",l+s*.09,a+o*.17,s*.684,1.64),G(e,"#18152b70",l+s*.08,a+o*.41,s*.28,o*.331)),G(e,"#181229",l+s*.45,a+o*.15,3,o*.6),G(e,"#080c2077",l+5,a+o*.39,s*.7,o*.09),Pe()<.45&&(G(e,"#111328",l+s*.45,a+o*.64,s*.39,13),G(e,"#676078",l+s*.45,a+o*.61,s*.35,10),G(e,"#27283e",l+s*.5,a+o*.63,s*.18,7)),G(e,"#080b1c",l+s*.9,0,3,512),G(e,"#645473",l+s*.94,0,1,512))}}});var am=["\u661F\u971E\u51B0\u5BA4","\u91D1\u9BC9\u9152\u6A13","\u85CD\u6708\u96FB\u5668","\u7D2B\u96F2\u8CD3\u9928","\u7D05\u5E06\u8336\u9910\u5EF3","\u6D77\u661F\u62BC","\u5929\u8679\u9EBB\u96C0","\u9280\u6CB3\u5531\u7247","\u842C\u666F\u85E5\u623F","\u9F8D\u5F71\u6232\u9662","\u7389\u862D\u9905\u5BB6","\u9713\u6E2F\u591C\u5E02","\u5F69\u9CF3\u73E0\u5BF6","\u591C\u5149\u7167\u76F8\u9928","\u7FE0\u96F2\u8336\u838A","\u6E2F\u7063\u9EB5\u5BB6"],om=["STAR ICE","GOLDEN KOI","BLUE MOON","VIOLET INN","RED SAIL","PAWN","RAINBOW","GALAXY","PHARMACY","DRAGON","MAGNOLIA","NIGHT MARKET","JADE GEMS","PHOTO","JADE TEA","HARBOUR"],Fa=["#ff2948","#ff8525","#00deff","#fd39ac","#ff304c","#13ffbd","#ff3562","#4a8aff","#ff4436","#ffd245","#fb4d9f","#0ee7f6","#ffa327","#d544ff","#00f9b7","#ff492e"],ri='-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,"Noto Sans CJK TC",sans-serif',Er='"PierDisplay",serif',Bf='"PierBrush",serif',Nr=Er;
 // Draw each Han glyph against its measured ink bounds. Fit the whole inscription
 // before applying the warm filament, saturated tube wall and diffuse surround.
 function marquee(ctx,text,x,y,width,height,hue,face,lit=true){
@@ -14734,10 +14734,10 @@ UnrealBloomPass.BlurDirectionY = new Vector2( 0.0, 1.0 );
        // Keep licence plates, playing distance and road paint in focus.
        float z=texture2D(depth15,st).r;
        float d=.32/max(.000183,1.-.99981714*z);
-       float defocus=.84*smoothstep(36.,159.,d)+1.09*(1.-smoothstep(.5,3.22,d));
+       float defocus=0.;
        vec2 radial=q*(.355*edge);
        vec3 back=readAt(-radial),front=readAt(radial);
-       c.rb+=vec2(front.r-c.r,back.b-c.b)*.57*edge;
+       c.rb+=vec2(front.r-c.r,back.b-c.b)*.14*edge;
        if(defocus>.085){
         vec3 soft=readAt(vec2(-.92,.45)*defocus)+readAt(vec2(.92,-.45)*defocus);
         soft+=readAt(vec2(.45,.92)*defocus)+readAt(vec2(-.45,-.92)*defocus);
@@ -14753,10 +14753,10 @@ UnrealBloomPass.BlurDirectionY = new Vector2( 0.0, 1.0 );
      c=mix(c,vec3(y),.029);
      // Enhanced: lift saturated neon hues (signs, brake lamps, Xmas lights) through the bloom gate.
      float chr=max(max(c.r,c.g),c.b)-min(min(c.r,c.g),c.b);
-     c+=max(c-vec3(.5),vec3(0.))*smoothstep(.16,.55,chr)*vec3(.1,.085,.07);
+     c+=max(c-vec3(.5),vec3(0.))*smoothstep(.62,.9,chr)*vec3(.05,.04,.035);
      c*=1.-.216*edge;
      float grain=grain15(gl_FragCoord.xy+floor(t15*23.)*vec2(3.717,19.61))-.5;
-     c+=grain*(.012+.016*(1.-high));
+     c+=grain*(.008+.011*(1.-high));
      gl_FragColor=vec4(c,1.);
    }
 `
@@ -14775,12 +14775,12 @@ UnrealBloomPass.BlurDirectionY = new Vector2( 0.0, 1.0 );
       const w=Mi.domElement.width,h=Mi.domElement.height;
       photo15.value=level;sceneTarget.setSize(w,h);pixel.value.set(1/w,1/h);
       if(hasHDR){
-        const highQ=level===2,sc=highQ?.54:.34;
+        const highQ=level===2,sc=highQ?.65:.55;
         const width=Math.max(96,Math.round(w*sc)),height=Math.max(64,Math.round(h*sc));
-        if(!bloom)bloom=new UnrealBloomPass(new Vector2(width,height),.46,.5,.72);
-        bloom.strength=highQ?.46:.38;
-        bloom.radius=highQ?.5:.46;
-        bloom.threshold=highQ?.72:.78;
+        if(!bloom)bloom=new UnrealBloomPass(new Vector2(width,height),.24,.28,.86);
+        bloom.strength=highQ?.24:.20;
+        bloom.radius=highQ?.28:.24;
+        bloom.threshold=highQ?.86:.90;
         bloom.setSize(width,height);
       }
       Mi.setRenderTarget(sceneTarget);
@@ -15056,7 +15056,7 @@ function ld(n){
     if(Ea||(Ea=n),n-Ea>1100){
       if(Us=Math.round(1e3*Ih/(n-Ea)),bn&&!dn&&!$t&&!$e&&(Ph=Us<55?Ph+1:0,Us<20||Ph>=2)){
         let t=Us<20?.38:.56;
-        Of=et(zi,Fe(quality12===1?(ln>900?.6:.83):t,zi*Math.sqrt(Fe(10,Us)/61))),Ph=0
+        Of=et(zi,Fe(Fe(.85,quality12===1?(ln>900?.6:.83):t),zi*Math.sqrt(Fe(10,Us)/61))),Ph=0
       }
       Ih=0;Ea=n;
     }
